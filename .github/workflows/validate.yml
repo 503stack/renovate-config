@@ -9,7 +9,7 @@ on:
 
 env:
   # renovate: datasource=npm depName=renovate
-  RENOVATE_VERSION: 45.49.9
+  RENOVATE_VERSION: 45.50.0
 
 permissions:
   contents: read
